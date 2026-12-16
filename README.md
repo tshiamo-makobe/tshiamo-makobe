@@ -1,7 +1,7 @@
 # Tshiamo Makobe
 
 IT support and aspiring cybersecurity analyst, based in Pretoria.<br>
-I'm looking for IT support or help desk work, a learnership, or a cybersecurity internship.
+I'm looking for an IT support or help desk role, or a cybersecurity internship or learnership.
 
 I worked in tech support at Glu in 2025, helping learners with the app when it wasn't working for them. Since August 2026 I've been studying cybersecurity full time with Hacking Hub. I mostly do the defensive side. I go through logs in Splunk and on the Linux command line to work out what an attacker did. Right now I'm doing TryHackMe's Cyber Security 101 and studying for AZ-900.
 
