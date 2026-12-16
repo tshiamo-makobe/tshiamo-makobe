@@ -6,7 +6,7 @@ Looking for IT support, technical support and help desk roles, learnerships, and
 <!-- DRAFT intro. Change any words that don't sound like you, I'll only fix spelling and grammar. -->
 I started out in tech support at Glu, helping learners get the app working, sorting out access problems and getting them back on track with their tasks. Since August 2026 I've been studying cybersecurity full time with Hacking Hub, mostly the defensive side: reading logs, working through investigations in Splunk and on the Linux command line, and figuring out what actually happened. Right now I'm doing TryHackMe's Cyber Security 101 and studying for AZ-900.
 
-[LinkedIn](https://www.linkedin.com/in/tshiamo-junior-makobe) · [TryHackMe](https://tryhackme.com/p/tshiamomak) · [Certificates](https://drive.google.com/drive/folders/144HN_CQZ_c1JJp2YYl80o4HHw-e9GpVD) · [Email](mailto:tshiamojunior10@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/tshiamo-junior-makobe) · [TryHackMe](https://tryhackme.com/p/tshiamomak) · [Certificates](https://drive.google.com/drive/folders/144HN_CQZ_c1JJp2YYl80o4HHw-e9GpVD) · [Microsoft Learn](https://learn.microsoft.com/en-us/users/tshiamojunior-3308/) · [Email](mailto:tshiamojunior10@gmail.com)
 
 ---
 
