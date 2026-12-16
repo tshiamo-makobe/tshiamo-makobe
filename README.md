@@ -34,8 +34,6 @@ Write-ups in my [soc-investigations](https://github.com/tshiamo-makobe/soc-inves
 
 The Defensive Security Operations path covered Wireshark, Splunk, log analysis, incident response, MITRE ATT&CK, the Cyber Kill Chain, NIST 800-53, Linux command line, Windows concepts, OWASP Top 10, and hashing and encoding.
 
-New certificates land here first: [all my certificates (Google Drive)](https://drive.google.com/drive/folders/144HN_CQZ_c1JJp2YYl80o4HHw-e9GpVD)
-
 ---
 
 ## 🚧 What I'm working on now
