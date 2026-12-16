@@ -54,7 +54,7 @@ Workplace experience during my Business Administration NQF 4 learnership. It was
 - **Help desk:** remote support for learners and facilitators on the Glu App, many of them at regional and remote sites. App installs, access problems, password and cell number changes, and tasks that wouldn't show up
 - **Logging and reporting:** logged every support interaction and its outcome, and wrote weekly summaries of tickets and testing feedback
 - **Task testing:** tried out new tasks loaded on the app before learners got them, to catch anything broken, confusing or not working, and reported issues to the Digital Team
-- **Learner follow-up:** called and WhatsApped learners who had fallen behind and walked them through finishing their tasks
+- **Learner follow-up:** followed up with learners who had fallen behind by phone and on WhatsApp, and walked them through finishing their tasks
 - **Task validation:** marked learner submissions against approved Q&A sheets and marking frameworks, kept records of redo requests and why, and flagged anything inconsistent for review. When the app was down for maintenance, I kept validating through the backend admin side
 
 ---
