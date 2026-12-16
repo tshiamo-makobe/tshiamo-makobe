@@ -50,7 +50,7 @@ This was workplace experience during my Business Administration NQF 4 learnershi
 
 As support assistant:
 - I helped learners and facilitators on the Glu App remotely, a lot of them at remote sites. Mostly app installs, login problems, password or cell number changes, and tasks not showing
-- I logged every support call and wrote a weekly report
+- I logged support calls and wrote weekly feedback reports
 - New tasks were loaded for us before the learners got them. I went through each one to check it worked and reported anything wrong to the Digital Team
 - I phoned learners who had fallen behind and helped them finish their tasks
 
