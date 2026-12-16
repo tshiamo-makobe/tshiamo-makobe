@@ -66,6 +66,6 @@ Workplace experience during my Business Administration NQF 4 learnership. It was
 
 ---
 
-## 🛠️ Tools I've used
+## 🛠️ Tools and frameworks I've used
 
-Splunk · Wireshark · Linux command line (grep) · Kali Linux · dirb · Hydra · Windows · MITRE ATT&CK · Cyber Kill Chain
+Splunk · Wireshark · Linux command line (grep) · Kali Linux · dirb · Hydra · Windows · MITRE ATT&CK · Cyber Kill Chain · NIST 800-53 · OWASP Top 10
