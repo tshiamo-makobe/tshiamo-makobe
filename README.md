@@ -63,7 +63,7 @@ As task validator:
 ## Qualifications
 
 - End-User Computing NQF 3, SpecCon Holdings (Dec 2025 to Nov 2026). Certificate pending
-- Business Administration NQF 4, Glu learnership (2025)
+- Business Administration NQF 4 learnership, Glu (2025)
 
 ---
 
