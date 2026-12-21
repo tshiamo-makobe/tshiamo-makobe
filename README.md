@@ -53,7 +53,7 @@ The Defensive Security Operations path had labs on Wireshark, Splunk, log analys
 This was workplace experience during my Business Administration NQF 4 learnership. I did two jobs.
 
 As support assistant:
-- I helped learners and facilitators on the Glu App remotely, a lot of them at remote sites. Mostly app installs, login problems, password or cell number changes, and tasks not showing
+- I helped learners and facilitators with the Glu App, mostly in person on site. Learners working from home got help from me remotely. The usual problems were app installs, login problems, password or cell number changes, and tasks not showing
 - I logged support calls and wrote weekly feedback reports
 - New tasks were loaded for us before the learners got them. I went through each one to check it worked and reported anything wrong to the Digital Team
 - I phoned learners who had fallen behind and helped them finish their tasks
