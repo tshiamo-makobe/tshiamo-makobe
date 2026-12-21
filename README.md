@@ -1,4 +1,4 @@
-<img src="assets/banner.png" alt="Tshiamo Junior Makobe. Aspiring Cybersecurity Analyst. Heading for cloud and AI security" width="100%">
+<img src="assets/banner.png" alt="Tshiamo Junior Makobe. Aspiring Cybersecurity Analyst. Cloud and AI security" width="100%">
 
 IT support and aspiring cybersecurity analyst, based in Pretoria.<br>
 I'm looking for an IT support or help desk role, or a cybersecurity internship or learnership, where I can put what I've learnt to use and keep building on it.
