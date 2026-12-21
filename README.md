@@ -1,4 +1,4 @@
-# Tshiamo Makobe
+<img src="assets/banner.png" alt="Tshiamo Makobe. IT support and blue team cybersecurity. Pretoria, South Africa" width="100%">
 
 IT support and aspiring cybersecurity analyst, based in Pretoria.<br>
 I'm looking for an IT support or help desk role, or a cybersecurity internship or learnership, where I can put what I've learnt to use and keep building on it.
@@ -23,13 +23,17 @@ These are my write-ups. They're all in my [soc-investigations](https://github.co
 
 ## Certificates
 
-| Provider | Course | Completed | Proof |
-|---|---|---|---|
-| Immersive Labs (Cyber Million) | Defensive Security Operations career path (68 CPE) | Nov 2026 | [Certificate](https://drive.google.com/file/d/1RrpBtMjG5qPKAponaDuBeGxKXmvi8Xb0/view) |
-| Immersive Labs (Cyber Million) | Cyber Fundamentals (14 CPE) | Oct 2026 | [Certificate](https://drive.google.com/file/d/1vAMuN59mYcDdcPkpVNujhGaXji9ah-J5/view) |
-| TryHackMe | Pre Security learning path | Dec 2026 | [Certificate](https://drive.google.com/file/d/1YtaxAjnhu1dzilqjfqHQizrlWFNJAsb4/view) |
-| Cisco Networking Academy | Networking Basics | Oct 2026 | [Certificate](https://drive.google.com/file/d/1eJrUhHf70oJKpssHqxki4Y77_qw77M2f/view) |
-| Cisco Networking Academy | Introduction to Cybersecurity | Sep 2026 | [Certificate](https://drive.google.com/file/d/18kS44d4AYSrEm0n8HL1vMiKmy471b3lo/view) |
+Click a badge to see the certificate.
+
+<p>
+<a href="https://drive.google.com/file/d/1RrpBtMjG5qPKAponaDuBeGxKXmvi8Xb0/view"><img src="assets/badges/immersive-dso.png" alt="Immersive Labs Defensive Security Operations, Nov 2026, 68 CPE" width="250"></a>
+<a href="https://drive.google.com/file/d/1vAMuN59mYcDdcPkpVNujhGaXji9ah-J5/view"><img src="assets/badges/immersive-fundamentals.png" alt="Immersive Labs Cyber Fundamentals, Oct 2026, 14 CPE" width="250"></a>
+<a href="https://drive.google.com/file/d/1YtaxAjnhu1dzilqjfqHQizrlWFNJAsb4/view"><img src="assets/badges/tryhackme-presecurity.png" alt="TryHackMe Pre Security path, Dec 2026" width="250"></a>
+</p>
+<p>
+<a href="https://drive.google.com/file/d/1eJrUhHf70oJKpssHqxki4Y77_qw77M2f/view"><img src="assets/badges/cisco-networking-basics.png" alt="Cisco Networking Academy Networking Basics, Oct 2026" width="250"></a>
+<a href="https://drive.google.com/file/d/18kS44d4AYSrEm0n8HL1vMiKmy471b3lo/view"><img src="assets/badges/cisco-intro-cybersecurity.png" alt="Cisco Networking Academy Introduction to Cybersecurity, Sep 2026" width="250"></a>
+</p>
 
 The Defensive Security Operations path had labs on Wireshark, Splunk, log analysis, incident response, MITRE ATT&CK, the Cyber Kill Chain, NIST 800-53, the Linux command line, Windows, OWASP Top 10, and hashing and encoding.
 
