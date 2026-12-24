@@ -73,4 +73,4 @@ As task validator:
 
 ## Tools I've used
 
-Splunk, Wireshark, Linux command line, Kali Linux, dirb, Hydra, Windows, MITRE ATT&CK, Cyber Kill Chain, NIST 800-53, OWASP Top 10, Active Directory, Windows Server 2025, Group Policy, DNS and DHCP, VirtualBox, 
+Splunk, Wireshark, Linux command line, Kali Linux, dirb, Hydra, Windows, MITRE ATT&CK, Cyber Kill Chain, NIST 800-53, OWASP Top 10, Active Directory, Windows Server 2025, Group Policy, DNS and DHCP, VirtualBox.
