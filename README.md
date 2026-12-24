@@ -43,7 +43,7 @@ The Defensive Security Operations path had labs on Wireshark, Splunk, log analys
 
 - TryHackMe Cyber Security 101. I started on 14 Dec 2026 and I'm on Windows and Active Directory Fundamentals now
 - AZ-900 Azure Fundamentals on Microsoft Learn. I want to write the exam in January 2027
-- A home lab with VirtualBox and Ubuntu, then a Wazuh home SOC lab. I'll put the write-ups here
+- My [home lab](https://github.com/tshiamo-makobe/home-lab). I recently started it, and right now it's focused on Active Directory: a small company network with a domain controller, a Windows 11 PC and staff accounts. Next I'm adding a help desk ticketing system that sends me random tickets, so I can handle staff queries like in a real workplace. After that comes Wazuh, for the SOC side
 
 ---
 
