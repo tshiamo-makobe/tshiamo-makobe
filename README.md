@@ -3,7 +3,7 @@
 IT support and cybersecurity student, based in Pretoria.<br>
 I'm looking for an IT support or help desk role, or a cybersecurity internship or learnership, where I can put what I've learnt to use and keep building on it.
 
-I worked in tech support at Glu in 2025, helping learners with the app when it wasn't working for them. Since August 2026 I've been studying cybersecurity full time with Hacking Hub. I mostly do the defensive side. I go through logs in Splunk and on the Linux command line to work out what an attacker did. Right now I'm doing TryHackMe's Cyber Security 101 and studying for AZ-900. Ultimately I want to go into cloud and AI security.
+I worked in tech support at Glu in 2025, helping learners with the app when it wasn't working for them. Since August 2026 I've been studying cybersecurity full time. I mostly do the defensive side. I go through logs in Splunk and on the Linux command line to work out what an attacker did. Right now I'm doing TryHackMe's Cyber Security 101 and studying for AZ-900. Ultimately I want to go into cloud and AI security.
 
 [LinkedIn](https://www.linkedin.com/in/tshiamo-junior-makobe) · [TryHackMe](https://tryhackme.com/p/tshiamomak) · [Certificates](https://drive.google.com/drive/folders/144HN_CQZ_c1JJp2YYl80o4HHw-e9GpVD) · [Microsoft Learn](https://learn.microsoft.com/en-us/users/tshiamojunior-3308/) · [Email](mailto:tshiamojunior10@gmail.com)
 
