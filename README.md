@@ -43,7 +43,7 @@ The Defensive Security Operations path had labs on Wireshark, Splunk, log analys
 
 - TryHackMe Cyber Security 101. I started on 14 Dec 2026 and I'm on Windows and Active Directory Fundamentals now
 - AZ-900 Azure Fundamentals on Microsoft Learn. I want to write the exam in January 2027
-- My [home lab](https://github.com/tshiamo-makobe/home-lab). It's a small company network with a domain controller, a Windows 11 PC and staff accounts in Active Directory. I've added a help desk ticketing system (osTicket) on a Linux server. Next I'm writing a PowerShell script that sends me random tickets, so I can handle staff queries like in a real workplace. After that comes Wazuh, for the SOC side
+- My [home lab](https://github.com/tshiamo-makobe/home-lab). It's a small company network with a domain controller, a Windows 11 PC and staff accounts in Active Directory. I've added a help desk ticketing system (osTicket) on a Linux server. A PowerShell script breaks something at random and logs a ticket for it, then I find the problem, fix it and [write it up](https://github.com/tshiamo-makobe/home-lab#tickets). Next comes Wazuh, for the SOC side
 
 ---
 
@@ -71,6 +71,9 @@ As task validator:
 
 ---
 
-## Tools I've used
+## Tools and frameworks
 
-Splunk, Wireshark, Linux command line, Kali Linux, dirb, Hydra, Windows, MITRE ATT&CK, Cyber Kill Chain, NIST 800-53, OWASP Top 10, Active Directory, Windows Server 2025, Group Policy, DNS and DHCP, VirtualBox.
+- **Systems:** Windows Server 2025, Windows 11, Active Directory, Group Policy, DNS and DHCP, Ubuntu Server, Linux command line, PowerShell, VirtualBox
+- **Support:** osTicket
+- **Security:** Splunk, Wireshark, Kali Linux, dirb, Hydra
+- **Frameworks I've worked with in labs:** MITRE ATT&CK, Cyber Kill Chain, NIST 800-53, OWASP Top 10
