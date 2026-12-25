@@ -1,6 +1,6 @@
-<img src="assets/banner.png" alt="Tshiamo Junior Makobe. Aspiring Cybersecurity Analyst. Cloud and AI security" width="100%">
+<img src="assets/banner.png" alt="Tshiamo Junior Makobe. IT Support and Cybersecurity Student" width="100%">
 
-IT support and aspiring cybersecurity analyst, based in Pretoria.<br>
+IT support and cybersecurity student, based in Pretoria.<br>
 I'm looking for an IT support or help desk role, or a cybersecurity internship or learnership, where I can put what I've learnt to use and keep building on it.
 
 I worked in tech support at Glu in 2025, helping learners with the app when it wasn't working for them. Since August 2026 I've been studying cybersecurity full time with Hacking Hub. I mostly do the defensive side. I go through logs in Splunk and on the Linux command line to work out what an attacker did. Right now I'm doing TryHackMe's Cyber Security 101 and studying for AZ-900. Ultimately I want to go into cloud and AI security.
